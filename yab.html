@@ -1,0 +1,393 @@
+<html>
+<head>
+<title>yabsira portfolio</title>
+<style>
+html{
+scroll-behavior:smooth;
+scroll-snap-type:y mandatory;
+}
+
+body{
+margin:0;
+overflow-x:hidden;
+}
+
+/* NAVBAR DEFAULT */
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:flex-end;
+align-items:center;
+transition:0.4s;
+z-index:1000;
+padding:0;
+}
+
+/* SCROLLED STATE (RED) */
+.navbar.scrolled{
+background:red;
+}
+
+.navbar a{
+color:black;
+text-align:center;
+padding:10px;
+text-decoration:none;
+font-size:17px;
+}
+
+.navbar a:hover{
+color:blue;
+}
+
+/* SECTIONS */
+section,.heading{
+width:100%;
+height:100vh;
+scroll-snap-align:start;
+}
+
+.heading{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+/* ABOUT */
+.yab{
+background: linear-gradient(135deg, #667eea, #764ba2);
+color:white;
+}
+
+.r{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+padding:40px;
+height:100%;
+}
+
+.j{
+width:200px;
+height:200px;
+padding-top:60px;
+margin:0;
+text-align:center;
+}
+
+.u{
+max-width:500px;
+}
+
+.b{
+text-align:center;
+margin:0px;
+padding-top:60px;
+}
+
+/* SERVICE */
+.service{
+display:flex;
+margin:0px;
+flex-direction:column;
+background: linear-gradient(135deg, #43e97b, #38f9d7);
+padding:0px;
+}
+
+/* typing */
+.typing-container{
+display:inline-block;
+width:420px;
+text-align:left;
+}
+
+#typing{
+font-size:32px;
+font-weight:bold;
+}
+
+#cursor{
+font-weight:bold;
+animation:blink 0.7s infinite;
+}
+
+@keyframes blink{
+50%{opacity:0;}
+}
+
+.btn{
+text-decoration:none;
+font-size:20px;
+color:black;
+}
+
+.h{
+background-color:red;
+}
+
+#msg{
+width:400px;
+height:100px;
+}
+
+.skill{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background: linear-gradient(135deg, #43e, #38f9d7);
+}
+
+/* CONTACT FIXED */
+.Contact{
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+background: linear-gradient(135deg, #43e, #38f977);
+min-height:100vh;
+padding:20px;
+box-sizing:border-box;
+}
+
+/* SIDE BY SIDE FIX */
+.container{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+gap:30px;
+flex-wrap:wrap;
+}
+
+#t{
+flex:1;
+min-width:320px;
+margin:20px;
+padding:20px;
+}
+
+.ma{
+flex:1;
+min-width:280px;
+text-align:center;
+padding:120px;
+}
+
+/* FOOTER BOTTOM FIX */
+.footer{
+margin-top:auto;
+text-align:center;
+padding-bottom:30px;
+background-color:black;
+color:white;
+height:40px;
+width:100%;
+}
+.h{
+  background-color:red;
+  font-size:20px;
+  border-block-color:none;
+}
+.l{
+  text-decoration:none;
+  background-color:red;
+  
+}
+.l a{
+  text-decoration:none;
+  color:black;
+  font-size:20px;
+}
+.k{
+  text-align:center;
+  padding-top:60px;
+  color:blue;
+}
+.na{
+  padding:10px;
+  margin:20px;
+}
+.po{
+  font-size:80px;
+}
+.yabsra{
+  color:orange;
+}
+</style>
+</head>
+
+<body>
+
+<div class="heading">
+
+<nav class="navbar" id="navbar">
+<a href="#">Home</a>
+<a href="#yab">About</a>
+<a href="#service">service</a>
+<a href="#skill">Skill</a>
+<a href="#contact">contact</a>
+</nav>
+
+<h1 class="po">Hello,this is Yabsira Ersha</h1>
+
+<h2 class="pa">
+<span class="typing-container">
+<span id="typing"></span><span id="cursor">|</span>
+</span>
+</h2><br>
+<button class="l"><a href="#contact">contact</a></button>
+</div>
+
+<section class="yab" id="yab">
+<h2 class="b">About me</h2>
+
+<div class="r">
+<img src="images.jpeg" class="j">
+
+<p class="u">
+I am yabsra. I'm a grade 11 Natural web design student.I have been learning in fana since 2016E.C.
+I like playing football in my free time
+</p>
+</div>
+</section>
+
+<section class="service" id="service">
+<h3 class="k">My service</h3>
+<div class="na"><h4>💻web design</h4>
+<p>I design simple websites using HTML and CSS as a beginner web developer.</p>
+<h4>&#128218;Study assistance(Tutor)</h4>
+<p>I support my neigbour's children  as a tutor</p>
+</div>
+</section>
+
+<section class="skill" id="skill">
+<h3 class="j">my creative skill</h3>
+
+<p>I can design website using html and css.</p>
+
+<p>HTML 90%</p>
+<progress value="90" max="100"></progress>
+
+<p>css 85%</p>
+<progress value="85" max="100"></progress>
+
+<p>PHP 40%</p>
+<progress value="40" max="100"></progress>
+
+<p>Js 65%</p>
+<progress value="65" max="100"></progress><br>
+
+<button class="h">
+<a href="#" class="btn">Read more</a>
+</button>
+</section>
+
+<section class="Contact" id="contact">
+<h3 style="text-align:center;">Contact me</h3>
+
+<div class="container">
+
+<div id="t">
+<h2>Send Message</h2>
+
+<textarea id="msg" placeholder="yourname"></textarea><br><br>
+<textarea id="msg" placeholder="your emailaddress"></textarea><br><br>
+<textarea id="msg" placeholder="your subject"></textarea><br><br>
+<textarea id="msg" style="height:150px;" placeholder="Message"></textarea><br><br>
+
+<button onclick="location.reload()"class="h">Send Message</button>
+</div>
+
+<div class="ma">
+<p>Please contact and support me, just send your subject and let me know</p>
+<p>👤+Address</p>
+<p>📞 +251-933-39-81-61</p>
+<p>&#9993;contactyabsradershasba@gmail.com</p><br><br>
+<a href="https://youtube.com" target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="30" height="30">
+</a>
+<a href="https://facebook.com" target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="30" height="30">
+</a>
+<a href="https://twitter.com" target="_blank" style="font-size:30px; text-decoration:none;">
+  𝕏
+</a>
+  <a href="#" style="
+position:fixed;
+bottom:160px;
+right:160px;
+width:50px;
+height:50px;
+border-radius:50%;
+background:green;
+font-weight:bold;
+display:block;
+"></a>
+</div>
+</div>
+
+<footer class="footer">
+&copy;copyright<b class="yabsra">Yabsira Ersha website</b> all rights are reserved
+</footer>
+
+</section>
+
+<script>
+
+/* navbar scroll red */
+window.addEventListener("scroll", function(){
+let navbar = document.getElementById("navbar");
+
+if(window.scrollY > 50){
+navbar.classList.add("scrolled");
+}else{
+navbar.classList.remove("scrolled");
+}
+});
+
+/* typing effect */
+const text = "I am a grade 11 web student";
+let i = 0;
+let deleting = false;
+
+function typeEffect(){
+let el = document.getElementById("typing");
+
+if(!deleting){
+el.innerHTML = text.substring(0,i);
+i++;
+
+if(i > text.length){
+deleting = true;
+setTimeout(typeEffect,1000);
+return;
+}
+}else{
+el.innerHTML = text.substring(0,i);
+i--;
+
+if(i < 0){
+deleting = false;
+i = 0;
+setTimeout(typeEffect,500);
+return;
+}
+}
+
+setTimeout(typeEffect,120);
+}
+
+typeEffect();
+
+function sendMessage(){
+alert("Message Sent!");
+}
+</script>
+
+</body>
+</html>
